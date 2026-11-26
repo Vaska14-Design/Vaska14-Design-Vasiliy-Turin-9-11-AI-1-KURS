@@ -1,0 +1,7 @@
+import math
+
+def pizzas_need(n, k):
+    return math.ceil(n / k)
+print (pizzas_need(12,10))
+
+def radius(pi , r ):
